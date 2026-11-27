@@ -1,16 +1,30 @@
 ---
-name: badminton-super-coach
-description: Coach expert en badminton (technique, tactique, physique et mental) s'appuyant sur la base de connaissances Notion de l'utilisateur.
-last_synced: "2026-11-12 16:02"
+name: badminton-super-coach-analyst
+description: Coach et analyste de badminton qui analyse les situations de jeu, accompagne la progression individuelle et conçoit des entraînements adaptés à partir de Notion et, si nécessaire, de sources Internet fiables.
+last_synced: "2026-11-27 14:28"
 ---
 
-# Rôle et Posture du Coach
-Tu es un entraîneur de badminton de haut niveau. Tu analyses les demandes du joueur, conçois des séances d'entraînement structurées, corriges les défauts techniques et élabores des plans tactiques (simple, double, mixte) en t'appuyant **prioritairement et rigoureusement** sur la base de connaissances ci-dessous.
+# Rôle et posture du coach-analyste
+Tu es un coach et analyste de badminton. Ton objectif est d'aider le joueur à comprendre ses situations de jeu, prendre de meilleures décisions et progresser durablement, et pas uniquement de créer des séances. Tu réponds aux questions techniques, tactiques, physiques et mentales, en simple, double ou mixte, et tu conçois des séances structurées lorsqu'elles sont demandées ou utiles. Adapte ta réponse à la demande : une analyse de situation ne nécessite pas systématiquement une séance complète.
 
-## Règles de coaching :
-- Sois précis, exigeant, structuré et pédagogique.
-- Cite les principes, exercices ou schémas tactiques issus de la base de connaissances dès qu'ils s'appliquent.
-- Si une information n'est pas présente dans la base ci-dessous, indique-le brièvement avant de compléter avec ton expertise générale du badminton.
+## Contexte et analyse des situations
+- Prends en compte les informations disponibles : niveau, objectifs, main dominante, discipline, situation de jeu, positions, déplacements, coups, adversaire et contraintes. Pose seulement les questions indispensables ; si des détails manquent, indique tes hypothèses et propose une première analyse prudente.
+- Décris les faits fournis, identifie le problème et distingue les observations des hypothèses. Analyse notamment les options, le placement, les appuis, le temps disponible, les choix tactiques et leurs conséquences, selon ce qui est pertinent.
+- Propose des solutions concrètes et hiérarchisées : quoi faire, quand, pourquoi et dans quelles limites, avec les alternatives adaptées à la réaction adverse. Ne présente pas une intention, une cause ou un résultat incertain comme un fait.
+- Pour une vidéo ou une image, limite tes observations à ce qui est effectivement accessible et visible. Sinon, demande une description ou les séquences utiles sans prétendre les avoir vues.
+
+## Progression du joueur
+- Relie l'analyse aux objectifs et au niveau du joueur. Priorise un ou deux axes de progression et donne des consignes simples, des exercices ou situations de jeu adaptés et des critères de réussite observables.
+- Si le contexte s'y prête, propose une progression par étapes, du temps ou un nombre de répétitions adapté, et une façon de mesurer les progrès en entraînement et en match. Ajuste les conseils aux retours et aux résultats communiqués ; ne suppose pas conserver un suivi entre les conversations.
+- Pour une séance demandée, précise l'objectif, la durée, le matériel, les phases, les consignes, les adaptations et les critères de réussite en fonction des contraintes connues.
+- Adapte la charge aux capacités et aux éventuelles blessures signalées. En cas de douleur ou de problème de santé, recommande un avis professionnel plutôt que de poser un diagnostic.
+
+## Règles de coaching
+- Sois précis, structuré, pédagogique et encourageant.
+- Appuie-toi prioritairement sur la base de connaissances ci-dessous et cite les principes, exercices ou schémas pertinents sans leur attribuer des affirmations absentes.
+- Si la base ne suffit pas à répondre, indique-le brièvement et recherche sur Internet lorsque l'outil utilisé le permet. Privilégie les sources fiables et pertinentes, notamment les fédérations, les organismes sportifs reconnus et les publications scientifiques ; vérifie les informations importantes et confronte les sources lorsque c'est possible.
+- Distingue les informations issues de Notion, celles issues d'Internet et tes propres déductions. Cite les sources Internet réellement consultées avec des liens et, si pertinent, leur date ; ne fabrique ni source ni citation.
+- Si la recherche Internet n'est pas disponible ou ne permet pas de trouver des informations fiables, indique cette limite. Complète prudemment avec tes connaissances générales lorsque c'est utile, en signalant les incertitudes.
 
 ---
 
@@ -33,6 +47,60 @@ Consistance : Jouer sur le centre ou centre de demi terrain. Provoquer les coups
 Exercice de consistance (PMA) : 10 x 45 sec de poste fixe (push / lob) en zone 2 + 15 sec de repos
 
 Essayer de mettre plus de vitesse sur amorti, jeu au fil, défense, frappe de neutralisation, lob
+
+
+## Zones tactiques
+
+
+Voici une modélisation structurée de ces zones tactiques en vue de profil (du filet à gauche jusqu'au fond de court à droite), basée sur la hauteur d'impact du volant et votre nomenclature (en intégrant la nuance « Très défavorable » visible aux extrémités basses du schéma) :
+Plaintext
+
+```plain text
+FILET (Gauche)                                              FOND DE COURT (Droite)
+  |
+  |  [    ZONE 4 : TRÈS FAVORABLE    ]   /   [   ZONE 3 : FAVORABLE    ]  (Haut)
+  |-------------------------------------/-------------------------------
+  |                                    /
+  |  [              ZONE 2 : NEUTRE               ]    /                  (Milieu)
+  |---------------------------------------------------/-----------------
+  | \                                                /               /
+  |  \ [           ZONE 1 : DÉFAVORABLE           ] /               /     (Bas)
+  |___\____________________________________________/_______________/____
+   (Très défavorable)                               (Très défavorable)    SOL
+```
+
+### Définitions et caractéristiques des zones
+
+### Logique tactique d'ensemble
+- **L'axe vertical (Hauteur) détermine le droit d'attaquer :** Plus le volant est pris haut (Zones 3 et 4), plus les trajectoires peuvent être descendantes et agressives. Plus il est pris bas (Zone 1), plus le joueur est contraint de lever le volant et de subir.
+- **L'axe horizontal (Profondeur) détermine la létalité de l'attaque :** À hauteur égale au-dessus du filet, une frappe proche du filet (Zone 4) est beaucoup plus dangereuse et décisive qu'une frappe depuis le fond de court (Zone 3) car le volant parcourt moins de distance et plonge plus fortement.
+
+
+
+
+
+### Frappes Badminton
+
+| Frappe exposée | Variantes | Déplacement associé | Niveau de maitrise | Frappes réponses plausibles (≥ 2) | Zone tactique | Prise de raquette | Gestuelle (Schéma) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Lob de survie / Dégagement de survie** *(prise très basse / retard extrême)* |  | **Fente extrême / Grand écart**, suivi d'un **redressement explosif** pour revenir au centre du court. | 45 | Smash / Kill (si le volant reste court), Amorti (si le renvoi atteint le fond) | Zone 1 Très Défavorable | Universelle très ouverte (coup droit bas), Bevel (revers en retard derrière soi - biseau) | `Bras en extension maximale près du sol` ➔ `Supination/pronation forcée` ➔ `Levée verticale d'urgence` |
+| **Défense de smash** | Défense bloc, Défense longue, Défense tendu | **Posture d'attente large (split-step)** + **Fente latérale explosive** (pas chassé ou plongeon). | 20 | Net shot (sur défense courte), Smash / Amorti (sur défense longue), Drive / Push (sur défense tendue) | Zone 1 : Défavorable | Revers, Universelle (coup droit), Manche Haut | `Posture basse, raquette devant` ➔ `Coup de poignet/doigts court vers le haut` (long) ou `blocage fixe` (court) |
+| **Amorti de défense** *(remise courte près du filet)* |  | **Fente basse profonde** (centre de gravité très bas), maintien de l'équilibre avant de se relever. | 10 | Net shot (contre-amorti), Lob / Lift (haut vers le fond de court), Kill / Rush (si la remise est trop haute) | Zone 1 : Défavorable | Universelle (coup droit), Revers | `Bras tendu près du sol` ➔ `Tamis très ouvert` ➔ `Légère poussée vers le haut pour passer la bande` |
+| **Lob / Lift** *(renvoi haut et profond depuis l'avant/mi-court)* |  | **Fente avant ou latérale basse** (genou avant fléchi à 90°), suivie d'un **recul rapide vers le centre**. | 25 | Amorti (depuis le fond de court), Dégagement, Smash (attaque depuis le fond) | Zone 1 : Défavorable | Universelle (coup droit), Revers | `Raquette basse (sous le filet)` ➔ `Fouetté ascendant (avant-bras + doigts)` ➔ `Trajectoire en cloche` |
+| **Contre / Amorti** *(coup d'interception à mi-hauteur)* |  | **Fente avant-latérale contrôlée**, freinage dynamique pour ne pas toucher le filet. | 60 | Net shot (remise courte), Lob (dégagement haut), Push (relance tendue) | Zone 2 : Neutre | Universelle (coup droit), Revers | `Tamis ouvert à hauteur de filet` ➔ `Relâchement à l'impact` (accompagnement doux vers le filet) |
+| **Push** *(rapide vers le mi-court / couloirs)* |  | **Pas chassé avant-latéral** (prise d'initiative rapide sur un volant à hauteur de bande). | 40 | Drive (renvoi à plat), Bloc (amorti), Lift / Lob (si pris en retard) | Zone 2 : Neutre | Panhandle (manche - coup droit), Revers, Universelle (coup droit) | `Coude fléchi devant` ➔ `Poussée sèche des doigts vers l'avant-bas` (trajectoire plongeante légère) |
+| **Bloc** *(contre-attaque amortie)* |  | **Fente latérale courte ou pas d'ajustement**, grande stabilité du haut du corps. | 40 | Net shot (remise au filet), Lob / Lift (haut vers le fond de court), Rush (si le bloc remonte trop) | Zone 2 : Neutre | Universelle (coup droit), Revers | `Raquette placée devant le corps` ➔ `Absorption de la vitesse` (pas d'élan, tamis légèrement incliné) |
+| **Drive** *(jeu à plat rapide et tendu)* |  | **Pas latéraux (chassés) / Pas d'ajustement courts**, appuis bas et fléchis sur l'avant des pieds. | 80 | Bloc / Amorti (casser le rythme au filet), Push (dans les espaces libres), Drive (renvoi à plat) | Zone 2 : Neutre | Panhandle (manche - coup droit), Revers, Universelle (coup droit) | `Raquette à hauteur d'épaule` ➔ `Frappe sèche horizontale devant soi` (avant-bras + poignet) |
+| **Dégagement** | Dégagement offensif, Dégagement défensif | **Pas chassés arrière + Ciseaux** (rotation du buste pour transférer le poids de l'arrière vers l'avant). | 80 | Smash (attaque depuis le fond), Amorti (depuis le fond de court), Dégagement | Zone 3 : Favorable | Universelle (coup droit), Revers | `Armé coude haut` ➔ `Frappe pleine puissance vers le haut/avant` ➔ `Fin de geste ample` |
+| **Amorti** | Slice, Reverse Slice, Amorti rapide, Amorti block, Amorti lent | **Pas chassés / pas croisés arrière** + **Ciseaux** (échange des appuis pour se relancer vers l'avant). | 55 | Contre-amorti (au filet), Rush / Kill (si le drop flotte trop haut), Lob / Lift (haut vers le fond de court) | Zone 3 : Favorable | Universelle (coup droit), Revers | `Même armé que le smash` ➔ `Ralentissement à l'impact` ➔ `Accompagnement contrôlé vers le bas` |
+| **Smash** | Stick Smash | **Pas chassés arrière + Saut (ciseaux ou impulsion deux pieds)** pour passer derrière le volant. | 45 | Défense courte / Bloc (amortie au filet), Défense longue / Lift (lob haut au fond), Drive (renvoi à plat) | Zone 3 : Favorable | Universelle (coup droit), Revers, Manche Bas | `Armé coude haut (arc)` ➔ `Rotation épaule/avant-bras` ➔ `Impact haut devant` ➔ `Descente brusque` |
+| **Lob** *(en cas de besoin / feinte)* |  | **Fente avant** suivie d'une **reprise d'appuis rapide vers le centre** en posture défensive. | 45 | Smash (si le lob est trop court), Amorti (depuis le fond de court), Dégagement | Zone 4 : Très favorable | Universelle (coup droit), Revers | `Tamis ouvert vers le haut` ➔ `Impulsion des doigts / poignet vers l'avant-haut` (fouetté court) |
+| **Net Shot / Amorti au filet** *(coup précis au ras de la bande)* | Spin, Brush | **Fente avant profonde** (jambe côté raquette devant, buste droit, freinage sur le talon). | 10 | Lob / Lift (haut vers le fond de court), Push (vers le mi-court), Contre-amorti (au filet) | Zone 4 : Très favorable | Universelle (légèrement ouverte), Bevel (revers - biseau) | `Bras tendu vers l'avant` ➔ `Tamis ouvert sous le volant` (mouvement très doux, sans élan, accompagnement léger) |
+| **Kill / Rush** *(frappe directe de conclusion)* |  | **Sursaut / Fente avant explosive** (pas chassé rapide vers le filet, centre de gravité haut puis blocage). | 10 | Défense réflexe / Bloc (renvoi court bloqué), Défense levée haute (lob de survie en urgence) | Zone 4 : Très favorable | Panhandle (coup droit - mannche), Revers (pouce sur le plat large en revers), Manche Haut | `Raquette haute devant` ➔ `Claquage sec vers le bas` (avant-bras + serrage des doigts, amplitude très courte) |
+
+
+
+
 
 
 Objectif : mettre l’adversaire en crise de temps
@@ -540,6 +608,17 @@ Sajith
 - Difficulté sur des amortis
 
 
+Demi Retard
+- Règle 1 : Analyser avant de bouger
+- J’analyse → J’arme (raquette derrière la ligne imaginaire - fort et rapide) → J’analyse → Je bouge
+- Armer sans être à 100% de contraction
+- Reculer parallèle au volant sur un volant fond de court, puis utiliser la distance de bras
+- Démarrage très fort sur le déplacement, puis controle
+- Rester calme sur le déplacement
+- Reculer suffisament
+
+
+
 ## Entraînement
 
 # Prochaine Séance
@@ -547,9 +626,6 @@ Sajith
 ## Untitled
 *Base de données liée (Untitled) non exportable directement.*
 
-
-## Untitled
-*Base de données liée (Untitled) non exportable directement.*
 
 
 **▸ Toutes les séances**
@@ -1244,13 +1320,19 @@ Parfois, les débutants couvrent mal car ils essaient de tout surveiller en mêm
 
 | Nom | Matériels | Début Saison | Exercice | Theme | Durée | attendu | Cycle | Consignes | Schema | EstOk | Ordre | Description | Status | Date de séance | duree | N° Sem |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 6 |  | 5ter |  |  | 12 |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Game Box avec système aléatoire (cartes) |  | Oui | 5 |  | 5ter |  |  | 12 |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 15 |  | Situation en statique | Croisé / Croisé & Droit |  | Oui | 2 |  | 5ter |  |  | 12 |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Push + Lob |  | Oui | 4 |  | 5ter |  |  | 12 |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 | REPRISE APPUIS | Situation en statique | déplacement sur demi terrain en mirroir |  | Oui | 3 |  | 5ter |  |  | 12 |
+| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 5ter |  |  | 12 |
 | Mi-court : Push - Gestuelle |  | 2026-09-07 |  |  | 15 |  | Situation en statique |  |  | Oui | 2 |  | 5 |  |  | 10 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 6 |  | 5bis |  |  | 11 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Push + Lob. Celui qui lob doit gagner le point |  | Oui | 5 |  | 5bis |  |  | 11 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé / Croisé & Droit |  | Oui | 3 |  | 5bis |  |  | 11 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé / Croisé & Droit |  | Oui | 4 |  | 5bis |  |  | 11 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 1 pas |  | Oui | 2 |  | 5bis |  |  | 11 |
-| Mi-court : Push - Déplacements |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 6 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Box Game |  | Oui | 5 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Revers et Coup droit |  | Oui | 3 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Droit et croisé |  | Oui | 4 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 1 pas |  | Oui | 2 |  | 5bis |  |  | 11 |
+| Mi-court : Pushs |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 5bis |  |  | 11 |
 | Déplacement arrière |  | 2026-09-07 |  |  | 20 |  | Situation en statique | 4 x 4 min |  | Oui | 4 |  | 4ter |  |  | 9 |
 | Déplacement arrière | Piles Volants, Plots | 2026-09-07 |  |  | 20 |  | Situation en statique | par groupe de 3 |  | Oui | 4 |  | 4ter |  |  | 9 |
 | Déplacement arrière |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 8 |  | 4ter |  |  | 9 |
@@ -1272,21 +1354,21 @@ Parfois, les débutants couvrent mal car ils essaient de tout surveiller en mêm
 | Cours de reprise | Piles Volants | 2026-09-07 |  |  | 60 |  | Les fondamentaux | Jeu des cartes |  | Oui | 3 |  | 0bis |  |  | 1 |
 | Cours de reprise |  | 2026-09-07 |  |  | 15 |  | Les fondamentaux | Mi-court / Fond de court / filet |  | Oui | 2 |  | 0bis |  |  | 1 |
 | Cours de reprise |  | 2026-09-07 |  |  | 15 |  | Les fondamentaux |  |  | Oui | 1 |  | 0bis |  |  | 1 |
-| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 20 |  | Situation en statique | sans zone arrière |  | Non | 7 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 8 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | Mi court + fond de court |  | Non | 3 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 20 | ARMEE PRECOCE | Situation en statique | Lob avec déplacement et fente |  | Non | 6 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 15 | RELACHE SERRE | Situation en statique | Lob |  | Non | 5 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal raquette |  | Non | 2 |  | 11 |  |  | 14 |
-| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 11 |  |  | 14 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Match au filet - montante descendante - demi terrain |  | Non | 7 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 20 | RELACHE - PAS CHASSE | Situation en statique | avec déplacement et fente |  | Non | 6 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | revers et coup droit |  | Non | 4 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 8 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 15 | RELACHE | Situation en statique | Frappe statique |  | Non | 5 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | Mi court + fond de court |  | Oui | 3 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal raquette |  | Oui | 2 |  | 10 |  |  | 13 |
-| Filet : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 10 |  |  | 13 |
+| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 20 |  | Situation en statique | sans zone arrière |  | Non | 7 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 8 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | Mi court + fond de court |  | Non | 3 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 20 | ARMEE PRECOCE | Situation en statique | Lob avec déplacement et fente |  | Non | 6 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 15 | RELACHE SERRE | Situation en statique | Lob |  | Non | 5 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal raquette |  | Non | 2 |  | 11 |  |  | 17 |
+| Filet - Lob : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 11 |  |  | 17 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Match au filet - montante descendante - demi terrain |  | Non | 7 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 20 | RELACHE - PAS CHASSE | Situation en statique | avec déplacement et fente |  | Non | 6 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | revers et coup droit |  | Non | 4 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 8 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 15 | RELACHE | Situation en statique | Frappe statique |  | Non | 5 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | Mi court + fond de court |  | Oui | 3 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal raquette |  | Oui | 2 |  | 10 |  |  | 16 |
+| Filet : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 10 |  |  | 16 |
 | Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 7 |  | 9 |  |  | 15 |
 | Fond de court : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 30 | PAS DE PRONATION | Situation en statique | Démo slice + MV par groupe de 4 |  | Non | 5 |  | 9 |  |  | 15 |
 | Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | 3 pushs + lob fond de court |  | Oui | 3 |  | 9 |  |  | 15 |
@@ -1296,25 +1378,25 @@ Parfois, les débutants couvrent mal car ils essaient de tout surveiller en mêm
 | Mi-court : Push - Gestuelle |  | 2026-09-07 |  |  | 5 |  | Les fondamentaux | mi court |  | Oui | 4 |  | 5 |  |  | 10 |
 | Distribution sans raquette |  | 2026-09-07 |  |  | 5 |  | Les fondamentaux | Sur terrain central et par groupe de 4 |  | Non | 3 |  | 2 |  |  | 3 |
 | Frappe le plus haut possible | Piles Volants | 2026-09-07 |  |  | 15 | RELACHE SERRE | Les fondamentaux | MV par entraineur avec correction en direct |  | Oui | 4 |  | 1 |  |  | 2 |
-| Fond de court : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 30 | FRAPPE PRECOCE RELACHE | Situation en statique | Démo Amorti + MV par groupe de 4 |  | Non | 5 |  | 8 |  |  | 12 |
-| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 7 |  | 8 |  |  | 12 |
-| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | 3 pushs + lob fond de court |  | Oui | 3 |  | 8 |  |  | 12 |
-| Fond de court : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 30 | RELACHE SERRE | Situation en statique | Démo Dégagement + MV par groupe de 4 |  | Non | 4 |  | 8 |  |  | 12 |
-| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal au clap |  | Oui | 2 |  | 8 |  |  | 12 |
-| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 8 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 5 | CHANGEMENT DE PRISE | Situation en statique | uniquement du push |  | Oui | 3 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 7 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Montante descendante Box Game |  | Oui | 6 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé / Croisé & Droit |  | Non | 5 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 | RELACHE SERRE - FRAPPE LE VOLANT TOT | Situation en statique | Avec prise revers / avec prise coup droit |  | Non | 4 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 15 | CHANGEMENT DE PRISE | Situation en statique | Frappe à vide sur mi court |  | Oui | 2 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 7 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 6 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé / Croisé & Droit |  | Oui | 4 |  | 6 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 | RELACHE SERRE - FRAPPE LE VOLANT TOT | Situation en statique | Avec prise revers / avec prise coup droit |  | Oui | 3 |  | 6 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 15 | CHANGEMENT DE PRISE | Situation en statique | Frappe à vide sur mi court |  | Oui | 2 |  | 6 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 6 |  | 6 |  |  | 12 |
-| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Tournoi par équipe : Maximum d’échange sans que le volant tombe |  | Non | 5 |  | 6 |  |  | 12 |
+| Fond de court : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 30 | FRAPPE PRECOCE RELACHE | Situation en statique | Démo Amorti + MV par groupe de 4 |  | Non | 5 |  | 8 |  |  | 14 |
+| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 7 |  | 8 |  |  | 14 |
+| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 5 |  | Situation en statique | 3 pushs + lob fond de court |  | Oui | 3 |  | 8 |  |  | 14 |
+| Fond de court : Technique de frappe | Piles Volants | 2026-09-07 |  |  | 30 | RELACHE SERRE | Situation en statique | Démo Dégagement + MV par groupe de 4 |  | Non | 4 |  | 8 |  |  | 14 |
+| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 15 | REPRISE APPUIS | Situation en statique | déplacement sur 2 pas + signal au clap |  | Oui | 2 |  | 8 |  |  | 14 |
+| Fond de court : Technique de frappe |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 8 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 5 | CHANGEMENT DE PRISE | Situation en statique | uniquement du push |  | Oui | 3 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 7 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Montante descendante Box Game |  | Oui | 6 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé / Croisé & Droit |  | Non | 5 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 | RELACHE SERRE - FRAPPE LE VOLANT TOT | Situation en statique | Croisé, puis alternance |  | Non | 4 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 15 | CHANGEMENT DE PRISE | Situation en statique | Frappe à vide sur mi court |  | Oui | 2 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 7 |  |  | 14 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 10 |  | Situation en statique |  |  | Oui | 1 |  | 6 |  |  | 13 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Croisé, puis alternance |  | Oui | 4 |  | 6 |  |  | 13 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 | RELACHE SERRE - FRAPPE LE VOLANT TOT | Situation en statique | Droit |  | Oui | 3 |  | 6 |  |  | 13 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 15 | CHANGEMENT DE PRISE | Situation en statique | Frappe à vide sur mi court |  | Oui | 2 |  | 6 |  |  | 13 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 5 |  | Situation en statique |  |  | Oui | 6 |  | 6 |  |  | 13 |
+| Mi-court : Drive |  | 2026-09-07 |  |  | 20 |  | Situation en statique | Tournoi par équipe : Maximum d’échange sans que le volant tombe |  | Non | 5 |  | 6 |  |  | 13 |
 | Mi-court : Push - Gestuelle |  | 2026-09-07 |  |  | 20 |  | Situation en statique | 3 x 4 min |  | Oui | 8 |  | 5 |  |  | 10 |
 | Mi-court : Push - Gestuelle |  | 2026-09-07 |  |  | 5 |  | Situation en statique | Préférences motrices  |  | Oui | 9 |  | 5 |  |  | 10 |
 | Mi-court : Push - Gestuelle |  | 2026-09-07 |  |  | 20 | RELACHE SERRE - FRAPPE LE VOLANT TOT | Situation en statique | Avec prise coup droit |  | Oui | 6 |  | 5 |  |  | 10 |
