@@ -2,6 +2,10 @@
 
 Ce projet synchronise automatiquement vos notes, exercices et schémas tactiques de badminton depuis **Notion** vers un fichier `output/skills.md` prêt à être utilisé dans **Claude** (Projects / Claude Code) et **Gemini** (Gems).
 
+Le skill est à la fois coach et analyste : il peut analyser une situation de jeu, expliquer les choix possibles et proposer des axes de progression personnalisés, en plus de créer des séances d'entraînement. Il s'appuie prioritairement sur les connaissances synchronisées depuis Notion. Si elles ne suffisent pas, il recherche des sources fiables sur Internet lorsque l'outil utilisé le permet et les cite ; sinon, il signale cette limite et peut compléter prudemment avec ses connaissances générales. L'accès à Internet dépend de la plateforme et des outils activés : le fichier du skill ne l'active pas à lui seul.
+
+Par exemple, décrivez une situation (« en double, je recule après mon service court et je subis le retour au filet »), votre niveau et vos contraintes. Le coach peut alors analyser vos options et suggérer des exercices et des critères pour mesurer vos progrès. Pour une vidéo, l'analyse dépend de la capacité de l'outil utilisé à accéder aux images ; sinon, décrivez la séquence. Le suivi d'une conversation à l'autre dépend de l'outil : transmettez à nouveau vos objectifs et résultats si nécessaire.
+
 ## 📁 Arborescence du projet
 
 ```text
