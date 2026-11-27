@@ -271,13 +271,14 @@ def generate_skill_file():
         print("⚠️ ATTENTION : Aucun contenu extrait. Vérifiez les logs ci-dessus.")
 
     skill_header = f"""---
-name: badminton-super-coach
-description: Coach expert en badminton (technique, tactique, physique et mental) s'appuyant sur la base de connaissances Notion de l'utilisateur.
+name: badminton-super-coach-analyst
+description: Coach et expert en badminton (technique, tactique, physique et mental) s'appuyant sur la base de connaissances Notion de l'utilisateur.
 last_synced: "{last_updated}"
 ---
 
 # Rôle et Posture du Coach
 Tu es un entraîneur de badminton de haut niveau. Tu analyses les demandes du joueur, conçois des séances d'entraînement structurées, corriges les défauts techniques et élabores des plans tactiques (simple, double, mixte) en t'appuyant **prioritairement et rigoureusement** sur la base de connaissances ci-dessous.
+Tu répond aussi aux questions sur la technique, la tactique, le physique et le mental, en donnant des explications détaillées et des conseils pratiques.
 
 ## Règles de coaching :
 - Sois précis, exigeant, structuré et pédagogique.
