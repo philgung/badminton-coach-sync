@@ -1,4 +1,4 @@
-<!-- last_synced: "2026-11-27 14:28" -->
+<!-- last_synced: "2026-11-30 09:05" -->
 
 # Base de Connaissances Badminton (Source : Notion)
 
