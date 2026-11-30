@@ -1,0 +1,9 @@
+{
+  "name": "badminton-coach",
+  "version": "1.0.0",
+  "description": "Coach et expert de badminton alimentés par vos notes Notion : conception de séances d'entraînement et analyse de situations de jeu.",
+  "author": {
+    "name": "philippe.gung"
+  },
+  "keywords": ["badminton", "coach", "entraînement", "analyse", "notion"]
+}

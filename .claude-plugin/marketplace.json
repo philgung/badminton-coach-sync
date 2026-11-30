@@ -1,0 +1,13 @@
+{
+  "name": "badminton-coach-marketplace",
+  "owner": {
+    "name": "philippe.gung"
+  },
+  "plugins": [
+    {
+      "name": "badminton-coach",
+      "source": "./",
+      "description": "Coach et expert de badminton alimentés par vos notes Notion."
+    }
+  ]
+}

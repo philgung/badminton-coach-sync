@@ -1,4 +1,4 @@
-name: Update Badminton Coach Skill
+name: Update Badminton Coach Knowledge
 
 on:
   # Permet de lancer la mise à jour à la demande d'un simple clic dans l'onglet "Actions" de GitHub
@@ -24,7 +24,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Générer output/SKILL.md depuis Notion
+      - name: Générer knowledge/connaissances.md depuis Notion
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_PAGE_IDS: ${{ secrets.NOTION_PAGE_IDS || secrets.NOTION_PAGE_ID }}
@@ -34,5 +34,5 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add output/SKILL.md
+          git add knowledge/connaissances.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: mise à jour des connaissances badminton depuis Notion" && git push)

@@ -1,28 +1,49 @@
-# 🏸 Badminton Super Coach — Notion to AI Skill
+# 🏸 Badminton Super Coach — Plugin Claude
 
-Ce projet synchronise automatiquement vos notes, exercices et schémas tactiques de badminton depuis **Notion** vers un fichier `output/skills.md` prêt à être utilisé dans **Claude** (Projects / Claude Code) et **Gemini** (Gems).
+Plugin Claude Code qui met vos notes, exercices et schémas tactiques de badminton (synchronisés depuis **Notion**) au service de deux skills :
 
-Le skill est à la fois coach et analyste : il peut analyser une situation de jeu, expliquer les choix possibles et proposer des axes de progression personnalisés, en plus de créer des séances d'entraînement. Il s'appuie prioritairement sur les connaissances synchronisées depuis Notion. Si elles ne suffisent pas, il recherche des sources fiables sur Internet lorsque l'outil utilisé le permet et les cite ; sinon, il signale cette limite et peut compléter prudemment avec ses connaissances générales. L'accès à Internet dépend de la plateforme et des outils activés : le fichier du skill ne l'active pas à lui seul.
+| Skill | Rôle |
+|---|---|
+| `badminton-coach` | **Coach** : conçoit des séances, des exercices et des plans de progression, répond aux questions techniques, tactiques, physiques et mentales. |
+| `badminton-analyste` | **Analyste / expert** : analyse une situation de jeu, explique les options et leurs conséquences, identifie les axes de progression. |
 
-Par exemple, décrivez une situation (« en double, je recule après mon service court et je subis le retour au filet »), votre niveau et vos contraintes. Le coach peut alors analyser vos options et suggérer des exercices et des critères pour mesurer vos progrès. Pour une vidéo, l'analyse dépend de la capacité de l'outil utilisé à accéder aux images ; sinon, décrivez la séquence. Le suivi d'une conversation à l'autre dépend de l'outil : transmettez à nouveau vos objectifs et résultats si nécessaire.
+Les deux skills s'appuient prioritairement sur `knowledge/connaissances.md` (généré depuis Notion). Si cela ne suffit pas, ils cherchent des sources fiables sur Internet quand l'outil le permet et les citent ; sinon ils signalent la limite. Le suivi d'une conversation à l'autre n'est pas conservé : retransmettez vos objectifs et résultats si nécessaire.
 
-## 📁 Arborescence du projet
+## 📁 Arborescence
 
 ```text
 badminton-coach-sync/
-├── .github/
-│   └── workflows/
-│       └── sync-coach.yml   # Action GitHub pour mettre à jour le fichier en 1 clic
-├── output/
-│   └── skills.md            # Fichier généré (ignoré au début, créé à la 1ère synchro)
-├── .env.example             # Modèle des variables d'environnement
-├── .gitignore               # Fichiers exclus de Git (dont .env)
-├── README.md                # Documentation
-├── requirements.txt         # Dépendances Python
-└── sync_coach.py            # Script principal d'extraction Notion -> Markdown
+├── .claude-plugin/
+│   ├── plugin.json            # Manifeste du plugin
+│   └── marketplace.json       # Permet d'installer le plugin depuis ce dépôt
+├── skills/
+│   ├── badminton-coach/SKILL.md
+│   └── badminton-analyste/SKILL.md
+├── knowledge/
+│   └── connaissances.md       # Généré depuis Notion (ne pas éditer à la main)
+├── .github/workflows/sync-coach.yml  # Mise à jour de la base en 1 clic
+├── sync_coach.py              # Extraction Notion -> Markdown
+├── tests/
+├── .env.example
+└── requirements.txt
 ```
 
-## 🚀 Installation & Utilisation
+## 🔌 Installation du plugin
+
+Depuis Claude Code :
+
+```text
+/plugin marketplace add votre-user/badminton-coach-sync   # ou le chemin local du dépôt
+/plugin install badminton-coach@badminton-coach-marketplace
+```
+
+Pour tester sans installer : `claude --plugin-dir /chemin/vers/badminton-coach-sync`.
+
+Les skills s'invoquent automatiquement selon votre demande, ou explicitement : `/badminton-coach:badminton-coach` et `/badminton-coach:badminton-analyste`.
+
+Exemple : « en double, je recule après mon service court et je subis le retour au filet » → analyse par l'analyste, puis séance proposée par le coach.
+
+## 🔄 Synchronisation Notion
 
 ### 1. Configuration Notion
 1. Créez une intégration sur [notion.so/my-integrations](https://www.notion.so/my-integrations) avec les droits de lecture (*Read content*).
@@ -30,33 +51,24 @@ badminton-coach-sync/
 3. Sur votre page Notion principale "Badminton", cliquez sur `•••` > **Connexions** > ajoutez votre intégration.
 4. Récupérez l'**ID de chaque page ou base de données** à synchroniser dans son URL (les 32 caractères à la fin de l'URL).
 
-### 2. Utilisation en local
+### 2. En local
 ```bash
-# Cloner le repo
-git clone https://github.com/votre-user/badminton-coach-sync.git
-cd badminton-coach-sync
-
-# Créer l'environnement virtuel et installer les dépendances
 python -m venv venv
-source venv/bin/activate  # Sur Windows : venv\Scripts\activate
+source venv/bin/activate  # Sur Windows : venv\Scriptsctivate
 pip install -r requirements.txt
 
-# Configurer les secrets
 cp .env.example .env
-# -> Éditez .env avec votre NOTION_TOKEN et NOTION_PAGE_IDS (IDs séparés par des virgules)
+# -> Éditez .env avec NOTION_TOKEN et NOTION_PAGE_IDS (IDs séparés par des virgules)
 
-# Lancer la génération à la demande
-python sync_coach.py
+python sync_coach.py      # régénère knowledge/connaissances.md
 ```
 
-### 3. Mise à jour à la demande directement depuis GitHub (Sans terminal)
-Grâce au fichier `.github/workflows/sync-coach.yml` inclus :
-1. Sur votre dépôt GitHub, allez dans **Settings > Secrets and variables > Actions**.
-2. Ajoutez les secrets `NOTION_TOKEN` et `NOTION_PAGE_IDS`. Renseignez les IDs des pages ou bases de données à synchroniser dans `NOTION_PAGE_IDS`, séparés par des virgules.
-3. Dès que vous modifiez vos notes dans Notion, allez dans l'onglet **Actions** de GitHub > **Update Badminton Coach Skill** > cliquez sur **Run workflow**.
-4. Votre fichier `output/skills.md` est automatiquement mis à jour dans le dépôt !
+### 3. Depuis GitHub (sans terminal)
+1. Dans **Settings > Secrets and variables > Actions**, ajoutez `NOTION_TOKEN` et `NOTION_PAGE_IDS`.
+2. Onglet **Actions** > **Update Badminton Coach Knowledge** > **Run workflow**.
+3. `knowledge/connaissances.md` est mis à jour et commité ; mettez ensuite le plugin à jour (`/plugin update`).
 
-## 🤖 Importer dans Claude ou Gemini
-- **Claude Code :** Placez `skills.md` dans `.claude/skills/badminton-coach/SKILL.md`.
-- **Claude.ai (Projects) :** Créez un projet "Coach Badminton" et ajoutez `output/skills.md` dans *Project Knowledge*.
-- **Gemini (Gems) :** Créez un Gem "Coach Badminton" et importez `output/skills.md` dans ses fichiers de connaissances.
+## 🧪 Tests
+```bash
+python -m unittest discover -s tests
+```

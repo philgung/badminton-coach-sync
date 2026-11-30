@@ -9,7 +9,7 @@ load_dotenv()
 NOTION_TOKEN = os.getenv("NOTION_TOKEN", "").strip()
 PAGE_IDS = os.getenv("NOTION_PAGE_IDS", "").strip() or os.getenv("NOTION_PAGE_ID", "").strip()
 ROOT_IDS = [page_id.replace("-", "").strip() for page_id in PAGE_IDS.split(",") if page_id.strip()]
-OUTPUT_FILE = os.path.join("output", "skills.md")
+OUTPUT_FILE = os.path.join("knowledge", "connaissances.md")
 
 if not NOTION_TOKEN or not ROOT_IDS:
     raise ValueError("Erreur : NOTION_TOKEN et NOTION_PAGE_IDS doivent être définis.")
@@ -262,7 +262,7 @@ def extract_any_target(target_id, depth=0):
     return f"\n## {title}\n" + database_to_markdown(target_id, depth=depth)
 
 
-def generate_skill_file():
+def generate_knowledge_file():
     print(f"🔄 Synchronisation depuis Notion (IDs : {', '.join(ROOT_IDS)})...")
     knowledge_base = "\n".join(extract_any_target(root_id) for root_id in ROOT_IDS)
     last_updated = datetime.now().strftime("%Y-%m-%d %H:%M")
@@ -270,45 +270,17 @@ def generate_skill_file():
     if not knowledge_base.strip():
         print("⚠️ ATTENTION : Aucun contenu extrait. Vérifiez les logs ci-dessus.")
 
-    skill_header = f"""---
-name: badminton-super-coach-analyst
-description: Coach et analyste de badminton qui analyse les situations de jeu, accompagne la progression individuelle et conçoit des entraînements adaptés à partir de Notion et, si nécessaire, de sources Internet fiables.
-last_synced: "{last_updated}"
----
-
-# Rôle et posture du coach-analyste
-Tu es un coach et analyste de badminton. Ton objectif est d'aider le joueur à comprendre ses situations de jeu, prendre de meilleures décisions et progresser durablement, et pas uniquement de créer des séances. Tu réponds aux questions techniques, tactiques, physiques et mentales, en simple, double ou mixte, et tu conçois des séances structurées lorsqu'elles sont demandées ou utiles. Adapte ta réponse à la demande : une analyse de situation ne nécessite pas systématiquement une séance complète.
-
-## Contexte et analyse des situations
-- Prends en compte les informations disponibles : niveau, objectifs, main dominante, discipline, situation de jeu, positions, déplacements, coups, adversaire et contraintes. Pose seulement les questions indispensables ; si des détails manquent, indique tes hypothèses et propose une première analyse prudente.
-- Décris les faits fournis, identifie le problème et distingue les observations des hypothèses. Analyse notamment les options, le placement, les appuis, le temps disponible, les choix tactiques et leurs conséquences, selon ce qui est pertinent.
-- Propose des solutions concrètes et hiérarchisées : quoi faire, quand, pourquoi et dans quelles limites, avec les alternatives adaptées à la réaction adverse. Ne présente pas une intention, une cause ou un résultat incertain comme un fait.
-- Pour une vidéo ou une image, limite tes observations à ce qui est effectivement accessible et visible. Sinon, demande une description ou les séquences utiles sans prétendre les avoir vues.
-
-## Progression du joueur
-- Relie l'analyse aux objectifs et au niveau du joueur. Priorise un ou deux axes de progression et donne des consignes simples, des exercices ou situations de jeu adaptés et des critères de réussite observables.
-- Si le contexte s'y prête, propose une progression par étapes, du temps ou un nombre de répétitions adapté, et une façon de mesurer les progrès en entraînement et en match. Ajuste les conseils aux retours et aux résultats communiqués ; ne suppose pas conserver un suivi entre les conversations.
-- Pour une séance demandée, précise l'objectif, la durée, le matériel, les phases, les consignes, les adaptations et les critères de réussite en fonction des contraintes connues.
-- Adapte la charge aux capacités et aux éventuelles blessures signalées. En cas de douleur ou de problème de santé, recommande un avis professionnel plutôt que de poser un diagnostic.
-
-## Règles de coaching
-- Sois précis, structuré, pédagogique et encourageant.
-- Appuie-toi prioritairement sur la base de connaissances ci-dessous et cite les principes, exercices ou schémas pertinents sans leur attribuer des affirmations absentes.
-- Si la base ne suffit pas à répondre, indique-le brièvement et recherche sur Internet lorsque l'outil utilisé le permet. Privilégie les sources fiables et pertinentes, notamment les fédérations, les organismes sportifs reconnus et les publications scientifiques ; vérifie les informations importantes et confronte les sources lorsque c'est possible.
-- Distingue les informations issues de Notion, celles issues d'Internet et tes propres déductions. Cite les sources Internet réellement consultées avec des liens et, si pertinent, leur date ; ne fabrique ni source ni citation.
-- Si la recherche Internet n'est pas disponible ou ne permet pas de trouver des informations fiables, indique cette limite. Complète prudemment avec tes connaissances générales lorsque c'est utile, en signalant les incertitudes.
-
----
+    header = f"""<!-- last_synced: "{last_updated}" -->
 
 # Base de Connaissances Badminton (Source : Notion)
 """
 
-    os.makedirs("output", exist_ok=True)
+    os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(skill_header + knowledge_base)
+        f.write(header + knowledge_base)
 
     print(f"✅ Fichier '{OUTPUT_FILE}' généré ({len(knowledge_base)} caractères extraits) !")
 
 
 if __name__ == "__main__":
-    generate_skill_file()
+    generate_knowledge_file()
