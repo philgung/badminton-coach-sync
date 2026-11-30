@@ -23,10 +23,18 @@ badminton-coach-sync/
 │   └── connaissances.md       # Généré depuis Notion (ne pas éditer à la main)
 ├── .github/workflows/sync-coach.yml  # Mise à jour de la base en 1 clic
 ├── sync_coach.py              # Extraction Notion -> Markdown
+├── package_plugin.py          # Construit dist/badminton-coach.zip
+├── dist/badminton-coach.zip   # Archive du plugin (générée)
 ├── tests/
 ├── .env.example
 └── requirements.txt
 ```
+
+## 📦 Archive du plugin
+
+`python package_plugin.py` génère `dist/badminton-coach.zip` (manifeste, skills et base de connaissances, à la racine de l'archive). Le workflow GitHub la reconstruit et la commite après chaque synchro Notion.
+
+Pour l'intégrer à Claude : dézippez-la dans un dossier et lancez `claude --plugin-dir <dossier>`, ou publiez-la via un marketplace. Pour claude.ai, un skill s'importe individuellement (Paramètres > Capacités > Skills) en zippant le dossier `skills/<nom>` ; la base de connaissances n'y est alors pas incluse.
 
 ## 🔌 Installation du plugin
 

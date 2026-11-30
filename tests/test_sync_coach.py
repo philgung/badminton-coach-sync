@@ -3,6 +3,7 @@ import json
 import os
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 from unittest.mock import patch
 
@@ -45,6 +46,21 @@ class PluginStructureTests(unittest.TestCase):
             self.assertIn("description:", skill)
             self.assertIn("${CLAUDE_PLUGIN_ROOT}/knowledge/connaissances.md", skill)
         self.assertTrue((ROOT / "knowledge" / "connaissances.md").is_file())
+
+
+class PackagePluginTests(unittest.TestCase):
+    def test_archive_contains_plugin_at_root(self):
+        import package_plugin
+        with tempfile.TemporaryDirectory() as directory:
+            archive_file = Path(directory) / "plugin.zip"
+            package_plugin.build_archive(ROOT, archive_file)
+            with zipfile.ZipFile(archive_file) as archive:
+                names = set(archive.namelist())
+        self.assertIn(".claude-plugin/plugin.json", names)
+        self.assertIn("skills/badminton-coach/SKILL.md", names)
+        self.assertIn("skills/badminton-analyste/SKILL.md", names)
+        self.assertIn("knowledge/connaissances.md", names)
+        self.assertFalse(any(n.startswith(("tests/", ".env", "sync_coach")) for n in names))
 
 
 if __name__ == "__main__":

@@ -30,9 +30,12 @@ jobs:
           NOTION_PAGE_IDS: ${{ secrets.NOTION_PAGE_IDS || secrets.NOTION_PAGE_ID }}
         run: python sync_coach.py
 
+      - name: Construire l'archive du plugin
+        run: python package_plugin.py
+
       - name: Committer et pousser le fichier mis à jour
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add knowledge/connaissances.md
+          git add knowledge/connaissances.md dist/badminton-coach.zip
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: mise à jour des connaissances badminton depuis Notion" && git push)
