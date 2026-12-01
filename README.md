@@ -7,7 +7,7 @@ Plugin Claude Code qui met vos notes, exercices et schémas tactiques de badmint
 | `badminton-coach` | **Coach** : conçoit des séances, des exercices et des plans de progression, répond aux questions techniques, tactiques, physiques et mentales. |
 | `badminton-analyste` | **Analyste / expert** : analyse une situation de jeu, explique les options et leurs conséquences, identifie les axes de progression. |
 
-Les deux skills s'appuient prioritairement sur `knowledge/connaissances.md` (généré depuis Notion). Si cela ne suffit pas, ils cherchent des sources fiables sur Internet quand l'outil le permet et les citent ; sinon ils signalent la limite. Le suivi d'une conversation à l'autre n'est pas conservé : retransmettez vos objectifs et résultats si nécessaire.
+Les deux skills s'appuient sur deux bases complémentaires : `knowledge/connaissances.md` (notes du joueur générées depuis Notion) et `knowledge/badminton-base-connaissances.md` (repères généraux de badminton). Ils les consultent de façon ciblée, sans lire les fichiers en entier. Si ces bases ne suffisent pas, ils cherchent des sources fiables sur Internet quand l'outil le permet et les citent ; sinon ils signalent la limite. Le suivi d'une conversation à l'autre n'est pas conservé : retransmettez vos objectifs et résultats si nécessaire.
 
 ## 📁 Arborescence
 
@@ -20,7 +20,8 @@ badminton-coach-sync/
 │   ├── badminton-coach/SKILL.md
 │   └── badminton-analyste/SKILL.md
 ├── knowledge/
-│   └── connaissances.md       # Généré depuis Notion (ne pas éditer à la main)
+│   ├── connaissances.md       # Généré depuis Notion (ne pas éditer à la main)
+│   └── badminton-base-connaissances.md  # Base générale complémentaire
 ├── .github/workflows/sync-coach.yml  # Mise à jour de la base en 1 clic
 ├── sync_coach.py              # Extraction Notion -> Markdown
 ├── package_plugin.py          # Construit dist/badminton-coach.zip

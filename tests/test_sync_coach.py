@@ -45,7 +45,9 @@ class PluginStructureTests(unittest.TestCase):
             self.assertIn(f"name: {name}\n", skill)
             self.assertIn("description:", skill)
             self.assertIn("${CLAUDE_PLUGIN_ROOT}/knowledge/connaissances.md", skill)
+            self.assertIn("${CLAUDE_PLUGIN_ROOT}/knowledge/badminton-base-connaissances.md", skill)
         self.assertTrue((ROOT / "knowledge" / "connaissances.md").is_file())
+        self.assertTrue((ROOT / "knowledge" / "badminton-base-connaissances.md").is_file())
 
 
 class PackagePluginTests(unittest.TestCase):
@@ -60,6 +62,7 @@ class PackagePluginTests(unittest.TestCase):
         self.assertIn("skills/badminton-coach/SKILL.md", names)
         self.assertIn("skills/badminton-analyste/SKILL.md", names)
         self.assertIn("knowledge/connaissances.md", names)
+        self.assertIn("knowledge/badminton-base-connaissances.md", names)
         self.assertFalse(any(n.startswith(("tests/", ".env", "sync_coach")) for n in names))
 
 
